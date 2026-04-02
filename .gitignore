@@ -1,0 +1,7 @@
+# .gitignore
+.env
+__pycache__/
+.venv/
+.uv/
+*.log
+.DS_Store
