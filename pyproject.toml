@@ -5,8 +5,13 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "confluent-kafka>=2.14.0",
-    "fastavro>=1.12.1",
+    "attrs>=26.1.0",
+    "authlib>=1.6.9",
+    "cachetools>=7.0.5",
+    "confluent-kafka[avro]>=2.14.0",
+    "faker>=40.12.0",
+    "fastavro>=1.0.0",
+    "httpx>=0.28.1",
     "python-dotenv>=1.2.2",
     "requests>=2.33.1",
 ]

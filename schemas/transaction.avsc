@@ -1,0 +1,21 @@
+{
+  "type": "record",
+  "name": "Transaction",
+  "namespace": "ar.com.aws.girls",
+  "fields": [
+    {"name": "tx_id", "type": "string"},
+    {"name": "card_id", "type": "string"},
+    {"name": "amount", "type": "double"},
+    {"name": "currency", "type": "string", "default": "USD"},
+    {"name": "merchant_id", "type": "string"},
+    {"name": "location", "type": {
+        "type": "record",
+        "name": "Location",
+        "fields": [
+            {"name": "lat", "type": "double"},
+            {"name": "lon", "type": "double"}
+        ]
+    }},
+    {"name": "timestamp", "type": "long", "logicalType": "timestamp-millis"}
+  ]
+}
