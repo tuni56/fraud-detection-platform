@@ -4,4 +4,7 @@ __pycache__/
 .venv/
 .uv/
 *.log
-.DS_Store
+.DS_Store.env
+__pycache__/
+.venv/
+.python-version
